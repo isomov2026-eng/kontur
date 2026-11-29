@@ -1,0 +1,187 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {};
+    objectVersion = 56;
+    objects = {
+        A10000000000000000000001 = {isa = PBXBuildFile; fileRef = A20000000000000000000001; };
+        A10000000000000000000002 = {isa = PBXBuildFile; fileRef = A20000000000000000000002; };
+        A10000000000000000000003 = {isa = PBXBuildFile; fileRef = A20000000000000000000003; };
+        A10000000000000000000004 = {isa = PBXBuildFile; fileRef = A20000000000000000000004; };
+
+        A20000000000000000000001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KonturApp.swift; sourceTree = "<group>"; };
+        A20000000000000000000002 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SigningScreen.swift; sourceTree = "<group>"; };
+        A20000000000000000000003 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SigningService.swift; sourceTree = "<group>"; };
+        A20000000000000000000004 = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+        A20000000000000000000005 = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Kontur-Bridging-Header.h"; sourceTree = "<group>"; };
+        A20000000000000000000006 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+        A20000000000000000000007 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Kontur.app; sourceTree = BUILT_PRODUCTS_DIR; };
+
+        A30000000000000000000001 = {
+            isa = PBXGroup;
+            children = (A30000000000000000000002, A30000000000000000000003);
+            sourceTree = "<group>";
+        };
+        A30000000000000000000002 = {
+            isa = PBXGroup;
+            children = (
+                A20000000000000000000001,
+                A20000000000000000000002,
+                A20000000000000000000003,
+                A20000000000000000000004,
+                A20000000000000000000005,
+                A20000000000000000000006,
+            );
+            path = Kontur;
+            sourceTree = "<group>";
+        };
+        A30000000000000000000003 = {
+            isa = PBXGroup;
+            children = (A20000000000000000000007);
+            name = Products;
+            sourceTree = "<group>";
+        };
+
+        A40000000000000000000001 = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = A70000000000000000000002;
+            buildPhases = (
+                A50000000000000000000001,
+                A50000000000000000000002,
+                A50000000000000000000003,
+                A50000000000000000000004,
+            );
+            buildRules = ();
+            dependencies = ();
+            name = Kontur;
+            productName = Kontur;
+            productReference = A20000000000000000000007;
+            productType = "com.apple.product-type.application";
+        };
+        A50000000000000000000001 = {
+            isa = PBXShellScriptBuildPhase;
+            alwaysOutOfDate = 1;
+            buildActionMask = 2147483647;
+            files = ();
+            inputPaths = ("$(SRCROOT)/build-rust.sh", "$(SRCROOT)/../core/Cargo.toml", "$(SRCROOT)/../core/Cargo.lock");
+            name = "Build Rust core";
+            outputPaths = ("$(DERIVED_FILE_DIR)/libkontur_core.a");
+            runOnlyForDeploymentPostprocessing = 0;
+            shellPath = /bin/bash;
+            shellScript = "/bin/bash \"$SRCROOT/build-rust.sh\"\n";
+        };
+        A50000000000000000000002 = {
+            isa = PBXSourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (A10000000000000000000001, A10000000000000000000002, A10000000000000000000003);
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+        A50000000000000000000003 = {
+            isa = PBXFrameworksBuildPhase;
+            buildActionMask = 2147483647;
+            files = ();
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+        A50000000000000000000004 = {
+            isa = PBXResourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (A10000000000000000000004);
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+        A60000000000000000000001 = {
+            isa = PBXProject;
+            attributes = {
+                LastSwiftUpdateCheck = 1600;
+                LastUpgradeCheck = 1600;
+                TargetAttributes = { A40000000000000000000001 = {CreatedOnToolsVersion = 16.0; }; };
+            };
+            buildConfigurationList = A70000000000000000000001;
+            compatibilityVersion = "Xcode 14.0";
+            developmentRegion = ru;
+            hasScannedForEncodings = 0;
+            knownRegions = (ru, Base);
+            mainGroup = A30000000000000000000001;
+            productRefGroup = A30000000000000000000003;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = (A40000000000000000000001);
+        };
+        A70000000000000000000001 = {
+            isa = XCConfigurationList;
+            buildConfigurations = (A80000000000000000000001, A80000000000000000000002);
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+        A70000000000000000000002 = {
+            isa = XCConfigurationList;
+            buildConfigurations = (A80000000000000000000003, A80000000000000000000004);
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+        A80000000000000000000001 = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                CLANG_ENABLE_MODULES = YES;
+                ENABLE_USER_SCRIPT_SANDBOXING = NO;
+                IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+                ONLY_ACTIVE_ARCH = YES;
+                SDKROOT = iphoneos;
+                SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+            };
+            name = Debug;
+        };
+        A80000000000000000000002 = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                CLANG_ENABLE_MODULES = YES;
+                ENABLE_USER_SCRIPT_SANDBOXING = NO;
+                IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+                SDKROOT = iphoneos;
+                SWIFT_COMPILATION_MODE = wholemodule;
+                SWIFT_OPTIMIZATION_LEVEL = "-O";
+            };
+            name = Release;
+        };
+        A80000000000000000000003 = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+                CODE_SIGN_STYLE = Automatic;
+                CURRENT_PROJECT_VERSION = 1;
+                GENERATE_INFOPLIST_FILE = YES;
+                INFOPLIST_FILE = Kontur/Info.plist;
+                LIBRARY_SEARCH_PATHS = ("$(inherited)", "$(DERIVED_FILE_DIR)");
+                MARKETING_VERSION = 0.1.0;
+                OTHER_LDFLAGS = ("$(inherited)", "-lkontur_core", "-liconv", "-lresolv", "-framework", Security, "-framework", CoreFoundation, "-framework", SystemConfiguration);
+                PRODUCT_BUNDLE_IDENTIFIER = org.kontur.signer;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+                SWIFT_OBJC_BRIDGING_HEADER = "Kontur/Kontur-Bridging-Header.h";
+                SWIFT_VERSION = 5.0;
+                TARGETED_DEVICE_FAMILY = 1;
+            };
+            name = Debug;
+        };
+        A80000000000000000000004 = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+                CODE_SIGN_STYLE = Automatic;
+                CURRENT_PROJECT_VERSION = 1;
+                GENERATE_INFOPLIST_FILE = YES;
+                INFOPLIST_FILE = Kontur/Info.plist;
+                LIBRARY_SEARCH_PATHS = ("$(inherited)", "$(DERIVED_FILE_DIR)");
+                MARKETING_VERSION = 0.1.0;
+                OTHER_LDFLAGS = ("$(inherited)", "-lkontur_core", "-liconv", "-lresolv", "-framework", Security, "-framework", CoreFoundation, "-framework", SystemConfiguration);
+                PRODUCT_BUNDLE_IDENTIFIER = org.kontur.signer;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+                SWIFT_OBJC_BRIDGING_HEADER = "Kontur/Kontur-Bridging-Header.h";
+                SWIFT_VERSION = 5.0;
+                TARGETED_DEVICE_FAMILY = 1;
+            };
+            name = Release;
+        };
+    };
+    rootObject = A60000000000000000000001;
+}
